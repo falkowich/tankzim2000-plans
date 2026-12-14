@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tankzim2000: report a bug</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+
+:root { --bg:#eef0ea; --fg:#1b1e17; --muted:#5d6455; --card:#f9faf6; --line:#d3d8ca; --accent:#4f6230;
+  --built:#2e7044; --decided:#2f5b8a; --open:#9a5b00; --parked:#6e736a; --rejected:#9b2c2c; --idea:#6a3f99;
+  --display:"Barlow Condensed", "Arial Narrow", sans-serif; --body:"IBM Plex Sans", system-ui, sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#13150f; --fg:#e4e7dc; --muted:#9da593;
+  --card:#1c1f17; --line:#353a2d; --accent:#a8bf78; --built:#7cc493; --decided:#8db4de; --open:#e0a548; --parked:#a3a89c;
+  --rejected:#e08585; --idea:#c2a0e6; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg:#13150f; --fg:#e4e7dc; --muted:#9da593; --card:#1c1f17; --line:#353a2d; --accent:#a8bf78;
+  --built:#7cc493; --decided:#8db4de; --open:#e0a548; --parked:#a3a89c; --rejected:#e08585; --idea:#c2a0e6; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 var(--body); }
+main { max-width:1280px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font:700 2rem var(--display); letter-spacing:.02em; margin:0 0 4px; }
+.lead { color:var(--muted); margin:0 0 16px; }
+a { color:var(--accent); }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.chip { border:1px solid var(--line); border-radius:999px; padding:1px 10px; font-size:.85rem; background:var(--card); }
+.chip.built { color:var(--built); } .chip.decided { color:var(--decided); } .chip.open { color:var(--open); }
+.chip.parked { color:var(--parked); } .chip.rejected { color:var(--rejected); } .chip.thoughts { color:var(--muted); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:12px; margin-top:20px; }
+.card { display:block; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent);
+  border-radius:6px; padding:14px 16px; color:inherit; text-decoration:none; }
+.card:hover, .card:focus-visible { border-color:var(--accent); }
+.card h2 { font:700 1.35rem var(--display); margin:0; }
+.card p { margin:6px 0 0; }
+.ms { color:var(--muted); font-size:.85rem; }
+.meta { color:var(--muted); font-size:.8rem; margin-top:28px; }
+
+main { max-width:1040px; }
+section p, section li { max-width:90ch; }
+nav.toc { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:8px 16px; margin:16px 0 8px; }
+nav.toc ol { margin:0; padding-left:20px; columns:2; column-gap:24px; } nav.toc a { color:var(--accent); }
+section h2 { font:700 1.5rem var(--display); margin:36px 0 6px; }
+section h3 { font:700 1.1rem var(--display); margin:18px 0 2px; letter-spacing:.02em; }
+table { border-collapse:collapse; width:100%; margin:10px 0; font-size:.95rem; }
+th, td { border:1px solid var(--line); padding:5px 10px; text-align:left; vertical-align:top; } th { background:var(--card); }
+code { font-family:ui-monospace, "IBM Plex Mono", monospace; font-size:.9em; background:var(--card); padding:0 4px; border-radius:3px; }
+pre { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:10px 14px; overflow-x:auto; }
+pre code { background:none; padding:0; }
+a { color:var(--accent); }
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="7f8e6525-92cd-43bf-ad0e-32f10b5c6ef7"></script>
+</head>
+<body>
+<main>
+<h1>How to report a bug</h1>
+<p class="lead">tankzim2000, a World War II tank simulation. Written from the program as it is built.</p>
+<nav class="toc" aria-label="Contents"><ol><li><a href="#bug-report">How to report a bug</a></li></ol></nav>
+<section id="bug-report"><h2>How to report a bug</h2><p>Something looks wrong: a tank drives the wrong way, a shot makes no sense, the window freezes. The program can pack what you saw into one file, so the battle can be looked at again exactly as it went. Nothing is sent anywhere: you pass the file on yourself.</p><h3>In the window</h3><ol><li>Press <strong>Report a problem</strong>, in the bar at the bottom of the window, beside <strong>Windows</strong>. Press it while what is wrong is on the screen: a picture of the window is taken the moment you press it.</li><li>Write what happened, and what you expected to happen instead. A sentence or two is enough.</li><li>The stretch of ticks starts around the moment shown. Scrub the timeline and press <strong>from here</strong> and <strong>to here</strong> to mark where the problem starts and ends. The stretch is shown as an amber band on the timeline.</li><li>If an event in the <strong>History</strong> window is part of it, tick the box on its row.</li><li>Press <strong>Save report</strong>. Packing takes a few seconds on a big map. Then the window shows where the file went, and <strong>Open folder</strong> opens that folder.</li></ol><p>The panel does not lock the window: you can move the map, scrub the timeline and open windows while you write. <strong>Cancel</strong> closes it and forgets the text.</p><h3>The file</h3><p>It is in the folder <code>out/bugs/</code> beside the program, named by date, time and game, for example <code>2026-12-14_180426_crest_cover-530403.tar.gz</code>. Send that file to whoever gave you the build, by mail, chat or a USB stick. One problem per report is easiest to follow.</p><p>What is in it:</p><table><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody><tr><td><code>note.json</code></td><td>Your text, the stretch of ticks, the events you ticked, the program&#x27;s version, the name of your operating system and the view you looked through</td></tr><tr><td><code>screenshot.png</code></td><td>The window as it was when you pressed the button</td></tr><tr><td><code>run.jsonl</code></td><td>The battle&#x27;s recording</td></tr><tr><td><code>game.json</code></td><td>The game: scenario, seed and the orders of each round, when the window has it</td></tr><tr><td><code>inputs/</code></td><td>The scenario and map files the game was played with</td></tr></tbody></table><p class="note">Nothing else: no user name, no other files from your computer. The file is a plain .tar.gz; any archive program opens it if you want to look first.</p><h3>Reading a report</h3><p>Whoever gets the file reads it with the same version of the program:</p><pre><code>cargo run --release -- bug read out/bugs/&lt;file&gt;.tar.gz
+cargo run --release -- gui --bug out/bugs/&lt;file&gt;.tar.gz</code></pre><p>The first prints the text, checks the version and the files, plays the game again when the report has it, and lists the events in the stretch. The second opens the window at the start of the stretch, in the view the report was made in.</p></section>
+<div class="meta">engine version 0.86.1 · built from docs/bugreport.json</div>
+</main>
+<a href="#" id="to-top" aria-label="Back to the top" title="Back to the top" hidden>&uarr;</a>
+<style>
+#to-top { position:fixed; right:max(16px, env(safe-area-inset-right, 0px)); bottom:max(16px, env(safe-area-inset-bottom, 0px));
+  z-index:20; width:44px; height:44px; border-radius:50%; background:var(--accent); color:var(--bg); text-decoration:none;
+  font:700 22px/44px system-ui, sans-serif; text-align:center; box-shadow:0 3px 10px rgba(0,0,0,.25); }
+#to-top:hover { filter:brightness(1.1); }
+#to-top:focus-visible { outline:2px solid var(--fg); outline-offset:3px; }
+</style>
+<script>
+(function () {
+  var b = document.getElementById("to-top");
+  function show() { b.hidden = window.scrollY < 600; }
+  window.addEventListener("scroll", show, { passive: true });
+  b.addEventListener("click", function (ev) {
+    ev.preventDefault();
+    window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+  show();
+})();
+</script>
+</body>
+</html>
